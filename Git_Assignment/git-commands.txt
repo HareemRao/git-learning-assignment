@@ -1,0 +1,11 @@
+COMMON GIT COMMANDS :
+
+1. git init :initialize a new git repository
+2. git add . : stage changes for commit
+3. git commit -m : commit staged changes with a message
+4. git status: show current repository status
+5. git push : push commits to remote repository
+6. git pull: fetch and merge change for remote
+7. git branch : List,create or delete branches
+8. git checkout: switch branches or restore files
+
